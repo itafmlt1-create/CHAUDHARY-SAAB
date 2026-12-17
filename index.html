@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHAUDHARY SAAB Fast Food &amp; BarBQ | Digital Menu &amp; WhatsApp Ordering</title>
+  <meta name="description" content="CHAUDHARY SAAB Fast Food &amp; BarBQ - Near Sultan Ghee Mills, Vehari Road, Multan. Order Pizzas, Wings, Pasta, Burgers, Shawarma &amp; Family Deals directly on WhatsApp." />
+
+  <!-- Google Fonts (Bouffe Typography: Fjalla One, Roboto Slab, Poppins, Caveat) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fjalla+One&family=Poppins:wght@400;500;600;700&family=Roboto+Slab:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div id="prog"></div>
+
+  <!-- Sticky Minimalist White Header -->
+  <nav class="navbar navbar-expand-lg navbar-light site-nav sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <div class="brand-logo-wrap">
+          <img src="assets/logo.jpg" alt="Chaudhary Saab Logo" />
+        </div>
+        <div>
+          <div class="brand-wordmark">CHAUDHARY SAAB</div>
+          <div class="brand-sub">Fast Food &amp; BarBQ</div>
+        </div>
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3">
+        <a href="#menu" class="btn btn-sm btn-outline-gold px-2 py-1 d-none d-sm-inline-flex align-items-center" aria-label="Search menu">
+          <i class="bi bi-search"></i>
+        </a>
+        <button type="button" class="btn btn-gold btn-sm px-3 py-2 d-inline-flex align-items-center gap-2" id="nav-order-btn">
+          <i class="bi bi-bag-check-fill"></i>
+          <span>Order</span>
+          <span class="badge bg-white text-dark rounded-pill" id="nav-cart-count">0</span>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse justify-content-center order-lg-2" id="mainNav">
+        <ul class="navbar-nav gap-lg-2 mt-2 mt-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Our Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Location &amp; Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bouffe-Style Orange Gradient Hero + Wave Divider -->
+  <header class="hero" id="top">
+    <div id="floaters" class="d-none"></div>
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <!-- Left Column: Headline & CTA -->
+        <div class="col-lg-6 text-center text-lg-start">
+          <div class="mb-2">
+            <span class="tbadge" id="tbadge">
+              <i class="bi bi-geo-alt-fill"></i>
+              <span id="tbadge-text">Dine-In • TakeAway • Home Delivery</span>
+            </span>
+          </div>
+          <div class="hero-script">Where Every Bite Tells A Story</div>
+          <div class="hero-outline-title">FAST FOOD &amp; BARBQ</div>
+          <div class="hero-solid-title" style="margin-top: 1.25rem; margin-bottom: 3rem;">
+            CHAUDHARY
+            <span class="position-relative d-inline-block">
+              SAAB
+              <svg width="82" height="32" viewBox="0 0 120 50" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 4px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.22)); pointer-events: none;">
+                <path d="M60 28C52 14 36 10 22 18C12 24 6 20 4 14C2 24 10 36 26 36C40 36 52 32 60 28Z" fill="#ffffff"/>
+                <path d="M60 28C68 14 84 10 98 18C108 24 114 20 116 14C118 24 110 36 94 36C80 36 68 32 60 28Z" fill="#ffffff"/>
+              </svg>
+            </span>
+          </div>
+          <p class="mb-4 opacity-90" style="max-width: 500px; margin-inline: auto; margin-left: 0;">
+            Stone-baked pizzas, crispy wings, cheesy Flemming pasta, zinger combos &amp; 19 value deals — freshly made to order in Multan.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2">
+            <a href="#menu" class="btn btn-bouffe-outline">ORDER NOW</a>
+            <button type="button" class="btn btn-wa px-4 py-2 rounded-0 fw-bold" id="hero-wa-btn">
+              <i class="bi bi-whatsapp me-1"></i> WHATSAPP ORDER
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Big Mustache Logo + 3D Spotlight Coverflow -->
+        <div class="col-lg-6 text-center">
+          <div class="hero-logo-badge">
+            <img src="assets/logo.jpg" alt="CHAUDHARY SAAB Mustache Emblem" />
+          </div>
+          <div class="showcase-wrap" id="stage">
+            <button type="button" class="showcase-nav prev" id="showcase-prev" aria-label="Previous dish">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+            <div class="showcase-track" id="ring"></div>
+            <button type="button" class="showcase-nav next" id="showcase-next" aria-label="Next dish">
+              <i class="bi bi-chevron-right"></i>
+            </button>
+          </div>
+          <div class="showcase-dots" id="showcase-dots"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curved Cream Wave Divider -->
+    <svg class="hero-wave" viewBox="0 0 1440 70" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,36 C360,76 1080,-6 1440,36 L1440,70 L0,70 Z" fill="#faf7f2" />
+    </svg>
+  </header>
+
+  <!-- 3-Column Service Highlights (Warm Cream) -->
+  <section class="sec-cream" id="highlights">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="service-icon-circle"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <div class="sec-eyebrow mb-1">WHATSAPP ORDER</div>
+              <h5 class="font-serif fw-bold mb-1">Direct Kitchen Order</h5>
+              <p class="small mb-0" style="color: var(--muted);">Add items to your cart and send complete order details directly to 0303-2430077 or 0345-8153514.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="service-icon-circle"><i class="bi bi-scooter"></i></div>
+            <div>
+              <div class="sec-eyebrow mb-1">FAST SERVICE</div>
+              <h5 class="font-serif fw-bold mb-1">Dine-In, TakeAway &amp; Delivery</h5>
+              <p class="small mb-0" style="color: var(--muted);">Hot &amp; fresh serving from 4:00 PM to 2:00 AM daily with area-wise home delivery.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="d-flex align-items-start gap-3">
+            <div class="service-icon-circle"><i class="bi bi-fire"></i></div>
+            <div>
+              <div class="sec-eyebrow mb-1">EXCELLENT FLAVOR</div>
+              <h5 class="font-serif fw-bold mb-1">4×1 Pizza &amp; BarBQ</h5>
+              <p class="small mb-0" style="color: var(--muted);">From Top Budget Pizzas to 4×1 Special Pizza, Crispy Wings &amp; Flemming Pasta.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6-Point Quality Breakdown -->
+      <div class="text-center mt-5 pt-3">
+        <div class="sec-eyebrow">ENJOY EVERY BITE</div>
+        <h2 class="sec-title mx-auto" style="max-width: 620px;">Fresh Ingredients, Bold Flavours &amp; Unbeatable Deals</h2>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-sm-6 col-lg-4">
+          <div class="num-badge">01</div>
+          <h6 class="font-serif fw-bold">Hand-Stretched Fresh Dough</h6>
+          <p class="small mb-0" style="color: var(--muted);">Baked hot to golden perfection for every Small, Medium &amp; Large pizza.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="num-badge">02</div>
+          <h6 class="font-serif fw-bold">100% Halal Spiced Chicken</h6>
+          <p class="small mb-0" style="color: var(--muted);">Fajita, Tikka, Malai Boti, Behari &amp; Seekh Kabab marinated fresh daily.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="num-badge">03</div>
+          <h6 class="font-serif fw-bold">Signature Cheesy Pastas</h6>
+          <p class="small mb-0" style="color: var(--muted);">Oven-broiled Flemming, Crispy, Creamy &amp; Chaudhary's Special Pasta.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="num-badge">04</div>
+          <h6 class="font-serif fw-bold">4-Way Wings Selection</h6>
+          <p class="small mb-0" style="color: var(--muted);">Crispy Fried, Ovenbaked, Smoky Bar.B.Q &amp; Hot &amp; Spicy Wings in 6pc or 12pc.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="num-badge">05</div>
+          <h6 class="font-serif fw-bold">Solo, Duo &amp; Family Deals</h6>
+          <p class="small mb-0" style="color: var(--muted);">19 value combos starting from Rs. 300/- up to Royal Family Feasts.</p>
+        </div>
+        <div class="col-sm-6 col-lg-4">
+          <div class="num-badge">06</div>
+          <h6 class="font-serif fw-bold">Late Night Open Till 2 AM</h6>
+          <p class="small mb-0" style="color: var(--muted);">Serving Near Sultan Ghee Mills, Vehari Road, Multan every evening till 2:00 AM.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-Tile Full-Width Category Mosaic -->
+  <section id="categories">
+    <div class="container-fluid px-0">
+      <div class="row g-0">
+        <div class="col-md-6">
+          <div class="mosaic-tile mosaic-orange" data-jump-cat="classic-pizza">
+            <div style="max-width: 62%; z-index: 2;">
+              <div class="mosaic-title">PIZZAS</div>
+              <p class="small mb-0 opacity-90">Top Budget, Classic, Premium &amp; 4×1 Special Pizza from Rs. 350/-</p>
+            </div>
+            <img src="assets/food/pizza-4x1.jpg" alt="Pizzas" class="mosaic-img" />
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="mosaic-tile mosaic-green" data-jump-cat="family">
+            <div style="max-width: 62%; z-index: 2;">
+              <div class="mosaic-title">FAMILY DEALS</div>
+              <p class="small mb-0 opacity-90">19 Value Combos for 1 Person, 2 Persons &amp; Big Family Feasts</p>
+            </div>
+            <img src="assets/food/family-feast.jpg" alt="Family Deals" class="mosaic-img" />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="mosaic-tile mosaic-red" data-jump-cat="wings">
+            <div style="max-width: 60%; z-index: 2;">
+              <div class="mosaic-title">WINGS</div>
+              <p class="small mb-0 opacity-90">Fried, Ovenbaked, Bar.B.Q &amp; Hot &amp; Spicy</p>
+            </div>
+            <img src="assets/food/wings-platter.jpg" alt="Wings" class="mosaic-img" />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="mosaic-tile mosaic-yellow" data-jump-cat="pasta">
+            <div style="max-width: 60%; z-index: 2;">
+              <div class="mosaic-title">PASTA</div>
+              <p class="small mb-0">Flemming, Crispy, Creamy &amp; Special</p>
+            </div>
+            <img src="assets/food/pasta-baked.jpg" alt="Pasta" class="mosaic-img" />
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="mosaic-tile mosaic-green" data-jump-cat="deals1">
+            <div style="max-width: 60%; z-index: 2;">
+              <div class="mosaic-title">BURGERS &amp; ROLLS</div>
+              <p class="small mb-0 opacity-90">Zinger, Patty Burger, Shawarma &amp; Twister</p>
+            </div>
+            <img src="assets/food/burger-deal.jpg" alt="Burgers" class="mosaic-img" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Interactive Menu Section (White) -->
+  <section class="sec-white" id="menu">
+    <div class="container">
+      <div class="text-center mb-4">
+        <div class="sec-eyebrow">OUR MENU</div>
+        <h2 class="sec-title">Order Fresh From Our Kitchen</h2>
+        <p class="small mx-auto" style="color: var(--muted); max-width: 580px;">
+          Select your size, tap <strong class="text-success">+ Add</strong>, or click any dish for 3D view &amp; spice customization.
+        </p>
+      </div>
+
+      <div class="row align-items-center g-2 mb-3">
+        <div class="col-md-8">
+          <div class="menu-search-wrap">
+            <i class="bi bi-search menu-search-icon"></i>
+            <input type="text" id="search" class="menu-search-input" placeholder="Search pizza, zinger, wings, pasta, shawarma, deal..." autocomplete="off" />
+            <button type="button" class="menu-search-clear" id="clear-search" aria-label="Clear search">
+              <i class="bi bi-x-circle-fill"></i>
+            </button>
+          </div>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <span class="small fw-bold text-gold" id="count">Loading menu...</span>
+        </div>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="tabs-scroll mb-4" id="tabs"></div>
+
+      <!-- Menu Cards Grid -->
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-3 g-md-4" id="grid"></div>
+
+      <div id="empty-state" class="text-center py-5 d-none">
+        <i class="bi bi-emoji-frown fs-1 text-gold mb-2 d-block"></i>
+        <h5 class="font-serif">No matching dishes found</h5>
+        <button type="button" class="btn btn-outline-gold btn-sm px-4 mt-2" id="reset-filters-btn">Show Full Menu</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section (Warm Cream) -->
+  <section class="sec-cream border-top" id="contact" style="border-color: var(--line) !important;">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-6">
+          <div class="bg-white p-4 rounded-4 border h-100 d-flex flex-column justify-content-between" style="border-color: var(--line) !important;">
+            <div>
+              <div class="sec-eyebrow">VISIT OR ORDER</div>
+              <h3 class="sec-title mb-3">CHAUDHARY SAAB Fast Food &amp; BarBQ</h3>
+              <p class="mb-2"><i class="bi bi-geo-alt-fill text-gold me-2"></i><strong>Address:</strong> Near Sultan Ghee Mills, Vehari Road, Multan</p>
+              <p class="mb-2"><i class="bi bi-clock-fill text-gold me-2"></i><strong>Timings:</strong> Daily 4:00 PM to 2:00 AM</p>
+              <p class="mb-2"><i class="bi bi-whatsapp text-success me-2"></i><strong>WhatsApp:</strong> 0303-2430077 &bull; 0345-8153514</p>
+              <p class="mb-4"><i class="bi bi-telephone-fill text-gold me-2"></i><strong>Phone:</strong> 0315-0273225</p>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="btn btn-wa px-3 py-2 contact-wa-btn" data-num="923032430077">
+                <i class="bi bi-whatsapp me-1"></i> WhatsApp 0303-2430077
+              </button>
+              <button type="button" class="btn btn-wa px-3 py-2 contact-wa-btn" data-num="923458153514">
+                <i class="bi bi-whatsapp me-1"></i> WhatsApp 0345-8153514
+              </button>
+              <a href="tel:+923032430077" class="btn btn-gold px-3 py-2">
+                <i class="bi bi-telephone-fill me-1"></i> Call Now
+              </a>
+              <a href="https://maps.app.goo.gl/Jng8s3zpgQHKi8Cx9" target="_blank" rel="noopener noreferrer" class="btn btn-outline-gold px-3 py-2">
+                <i class="bi bi-compass-fill me-1"></i> Get Directions
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <iframe
+            class="map-frame"
+            title="CHAUDHARY SAAB Fast Food & BarBQ Location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Sultan%20Ghee%20Mills%20Vehari%20Road%20Multan&t=&z=15&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark Charcoal Bouffe-Style Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary">
+        <div class="col-lg-4">
+          <div class="font-serif fs-4 fw-bold text-white mb-2">CHAUDHARY SAAB</div>
+          <p class="small mb-0" style="color: #9e9993;">
+            Fast Food &amp; BarBQ — Where Every Bite Tells A Story. Serving fresh pizzas, wings, pasta, burgers &amp; family deals in Multan.
+          </p>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="footer-heading">Address</div>
+          <p class="small mb-2">Near Sultan Ghee Mills, Vehari Road, Multan</p>
+          <a href="https://maps.app.goo.gl/Jng8s3zpgQHKi8Cx9" target="_blank" rel="noopener noreferrer" class="small text-warning text-decoration-none">Open in Google Maps &rarr;</a>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="footer-heading">Contact Us</div>
+          <p class="small mb-1">WhatsApp: 0303-2430077</p>
+          <p class="small mb-1">WhatsApp: 0345-8153514</p>
+          <p class="small mb-0">Phone: 0315-0273225</p>
+        </div>
+        <div class="col-lg-2">
+          <div class="footer-heading">Working Hours</div>
+          <p class="small mb-1">Every Day</p>
+          <p class="small text-white fw-semibold mb-0">4:00 PM – 2:00 AM</p>
+        </div>
+      </div>
+      <div class="pt-3 text-center small" style="color: #888;">
+        &copy; <span id="year"></span> CHAUDHARY SAAB Fast Food &amp; BarBQ. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Pill -->
+  <button type="button" id="fab">
+    <i class="bi bi-cart-check-fill"></i>
+    <span id="fab-text">View Order • 0 items • Rs. 0/-</span>
+  </button>
+
+  <!-- Sticky Bottom Action Bar -->
+  <div class="sticky-bar">
+    <div class="container">
+      <div class="row g-2">
+        <div class="col-4">
+          <a href="tel:+923032430077" class="btn btn-gold w-100 btn-sm py-2">
+            <i class="bi bi-telephone-fill"></i> Call
+          </a>
+        </div>
+        <div class="col-4">
+          <a href="#menu" class="btn btn-outline-gold w-100 btn-sm py-2">
+            <i class="bi bi-grid-fill"></i> Menu
+          </a>
+        </div>
+        <div class="col-4">
+          <button type="button" class="btn btn-wa w-100 btn-sm py-2" id="sticky-wa-btn">
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3D Dish Detail Modal -->
+  <div class="dish-modal-backdrop" id="dishModal" aria-hidden="true">
+    <div class="dish-modal-box">
+      <button type="button" class="modal-close-btn" id="m-close" aria-label="Close modal">&times;</button>
+      <div class="row g-0 align-items-center p-3 p-md-4">
+        <div class="col-md-5 text-center">
+          <div class="plate-stage" id="plateStage">
+            <div class="plate-3d" id="m-plate">
+              <img src="" alt="" id="m-img" />
+            </div>
+          </div>
+          <div class="small text-muted mb-2"><i class="bi bi-arrow-left-right text-gold me-1"></i> Drag plate to rotate in 3D</div>
+          <span class="badge rounded-pill text-bg-warning text-dark fw-bold" id="m-badge"></span>
+        </div>
+        <div class="col-md-7 mt-3 mt-md-0">
+          <div class="small text-gold fw-bold text-uppercase" id="m-cat"></div>
+          <h3 class="font-serif fw-bold mb-2" id="m-title"></h3>
+          <p class="small text-muted mb-3" id="m-desc"></p>
+          <div class="modal-info-block">
+            <div class="modal-info-label">Ingredients / Included</div>
+            <div class="small" id="m-ing"></div>
+          </div>
+          <div class="row g-2 mb-3">
+            <div class="col-sm-6">
+              <div class="modal-info-block h-100 mb-0">
+                <div class="modal-info-label">How It Is Made</div>
+                <div class="small text-muted" id="m-how"></div>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="modal-info-block h-100 mb-0">
+                <div class="modal-info-label">Best With</div>
+                <div class="small text-muted" id="m-best"></div>
+              </div>
+            </div>
+          </div>
+          <div class="mb-3">
+            <div class="modal-info-label mb-1">Size / Portion</div>
+            <div class="d-flex flex-wrap gap-2" id="m-variants"></div>
+          </div>
+          <div class="mb-3 d-none" id="m-spice-wrap">
+            <div class="modal-info-label mb-1">Spice Level</div>
+            <div class="d-flex flex-wrap gap-2" id="m-spices"></div>
+          </div>
+          <div class="mb-3" id="m-note-wrap">
+            <div class="modal-info-label mb-1">Flavour / Custom Note (Optional)</div>
+            <input type="text" id="m-note" class="form-control" placeholder="Any flavour preference or instruction..." />
+          </div>
+          <div class="d-flex flex-wrap align-items-center gap-2 pt-2 border-top">
+            <div class="qty-box">
+              <button type="button" id="m-dec">−</button>
+              <span class="px-2 fw-bold" id="m-qty">1</span>
+              <button type="button" id="m-inc">+</button>
+            </div>
+            <button type="button" class="btn btn-wa flex-grow-1 py-2" id="m-add">
+              <i class="bi bi-cart-plus-fill me-1"></i> Add • Rs. 0/-
+            </button>
+            <button type="button" class="btn btn-outline-gold w-100 py-2 mt-1" id="m-wa-direct">
+              <i class="bi bi-whatsapp text-success me-1"></i> Quick Order This Item on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart & WhatsApp Checkout Drawer -->
+  <div class="drawer-backdrop" id="cartDrawer" aria-hidden="true">
+    <div class="dsheet">
+      <div class="dsheet-head">
+        <div>
+          <h5 class="font-serif mb-0 fw-bold">Your Order</h5>
+          <small class="text-muted">Order details will be sent directly on WhatsApp</small>
+        </div>
+        <button type="button" class="btn-close" id="d-close" aria-label="Close drawer"></button>
+      </div>
+      <div class="dsheet-body">
+        <div id="dlist"></div>
+        <div class="mt-3 mb-3">
+          <div class="modal-info-label mb-2">Quick Add Sides &amp; Combos</div>
+          <div class="quick-strip" id="quick"></div>
+        </div>
+        <div class="modal-info-block mb-3" id="bill"></div>
+        <div class="mb-3">
+          <div class="modal-info-label mb-2">1. Select Order Type</div>
+          <div class="seg-toggle mb-2" id="otype">
+            <button type="button" class="active" data-type="Dine-In">🍽️ Dine-In</button>
+            <button type="button" data-type="TakeAway">🥡 TakeAway</button>
+            <button type="button" data-type="Home Delivery">🛵 Delivery</button>
+          </div>
+          <div id="dinein-fields">
+            <label class="small text-muted mb-1" for="ctable">Table Number</label>
+            <select id="ctable" class="form-select">
+              <option value="Table 1">Table 1</option>
+              <option value="Table 2">Table 2</option>
+              <option value="Table 3">Table 3</option>
+              <option value="Table 4">Table 4</option>
+              <option value="Table 5">Table 5</option>
+              <option value="Table 6">Table 6</option>
+              <option value="Table 7">Table 7</option>
+              <option value="Table 8">Table 8</option>
+              <option value="Table 9">Table 9</option>
+              <option value="Table 10">Table 10</option>
+              <option value="Counter / Family Hall">Counter / Family Hall</option>
+            </select>
+          </div>
+          <div id="delivery-fields" class="d-none">
+            <label class="small text-muted mb-1" for="caddress">Delivery Address (Multan)</label>
+            <input type="text" id="caddress" class="form-control mb-1" placeholder="House/Street, Colony/Area near Vehari Road..." />
+            <div class="small text-danger"><i class="bi bi-info-circle me-1"></i>Area-wise delivery charges apply.</div>
+          </div>
+        </div>
+        <div class="mb-3">
+          <div class="modal-info-label mb-2">2. Customer Details</div>
+          <div class="row g-2 mb-2">
+            <div class="col-6"><input type="text" id="cname" class="form-control" placeholder="Your Name" /></div>
+            <div class="col-6"><input type="tel" id="cphone" class="form-control" placeholder="Phone (03XX-...)" /></div>
+          </div>
+          <input type="text" id="cnote" class="form-control" placeholder="Special kitchen note (e.g. less spicy, extra dip)..." />
+        </div>
+        <div class="mb-2">
+          <div class="modal-info-label mb-2">3. Send Order To WhatsApp</div>
+          <div class="seg-toggle" id="wanum-toggle">
+            <button type="button" class="active" data-num="923032430077">📱 0303-2430077</button>
+            <button type="button" data-num="923458153514">📱 0345-8153514</button>
+          </div>
+        </div>
+      </div>
+      <div class="dsheet-foot">
+        <div class="d-flex align-items-center justify-content-between mb-2">
+          <span class="small text-muted">Total Payable (PKR)</span>
+          <span class="fs-5 fw-bold text-dark" id="dtot">Rs. 0/-</span>
+        </div>
+        <button type="button" class="btn btn-wa w-100 py-2 fs-6" id="csend">
+          <i class="bi bi-whatsapp me-1"></i> Place Order on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="position-fixed top-0 end-0 p-3" style="z-index: 1090; margin-top: 64px;">
+    <div id="cartToast" class="toast align-items-center text-bg-dark border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body small" id="toast-msg">Added to order!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
